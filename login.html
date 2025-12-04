@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+    *{
+        margin:0;
+        padding:0;
+       /* box-sizing: border-box;*/
+    }
+
+body{
+    background-color: black;
+}
+.circle {
+    position:absolute;
+    top:-400px;
+    right:-400px;
+
+  width: 1000px;
+  height: 1000px;
+  border-radius: 50%;
+  background: radial-gradient(circle,
+  rgba(30, 30, 165, 1)  0%,
+  rgba(0, 123, 255, 0.5) 10%,     /* Strong color at center */
+    rgba(0, 123, 255, 0.4) 20% , /* Lighter */
+    rgba(0, 123, 255, 0.0) 100%  /* Fully faded at edges */
+  );
+  animation: moveRL 2s linear  forwards/*"infinite" -- for infinite times */;
+}
+@keyframes moveRL {
+  from { transform: translateX(0PX); }
+  to   { transform: translateX(-1300px); }
+}
+
+form{
+   padding:30px;
+   
+
+}
+
+form input{
+    margin:40px;
+padding:20px;
+border: black 2px solid;
+width: 250px;
+border:none;
+border-bottom: solid white 2px  ;
+background-color: transparent;
+color: white;
+font-size: 15px;
+animation: fadeIn 3s forwards;
+}
+input:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.form_container{
+   margin:250px 50px 500px 1000px;
+   background-color: transparent;
+   width:400px;
+   
+}
+
+form button{
+
+    padding:10px;
+    width:40%;
+    margin:20px 20px 20px 50px;
+    background-color: rgba(0, 123, 255, 0.4);
+    cursor: pointer;
+    border-radius: 15%;
+    font-size: 15px;
+   animation: fadeIn 3s forwards;
+}
+input::placeholder{
+    color: white;
+    font-size: 15px;
+}
+
+</style>
+
+</head>
+<body>
+   <div class="circle">
+
+   </div>
+
+   <div class="form_container">
+    <form action="biography.html">
+
+        <input type="text" placeholder="Enter username" required><br>
+        <input type="password" placeholder="Enter password" required><br>
+        <button type="submit">Login</button><br>
+    </form>
+   </div>
+</body>
+</html>
